@@ -17,11 +17,21 @@ Domain LoRA Pipeline is complete. Model Regression Detector is active, with a ve
 
 ## For Agents
 
-- [Current profile, skills and projects](/INDEX.md): Authoritative profile, experience, hobbies, featured work and lab status.
+- [Current profile, skills and projects](/INDEX.md): Authoritative profile, experience, hobbies, the Agent Lab and side quests.
 - [Reading guide](/AGENTS.md): How to interpret the portfolio and its evidence.
 - [Site map](/SITEMAP.md): Available pages and supporting files.
 
-## Featured projects
+## Agent Lab
+
+- [RCM Denial Agent](/demos/rcm-denial-agent/): Healthcare revenue cycle. Works denied claims with payer-policy retrieval and a validator; a biller approves every submission. [Playground](/playground/rcm-denial-agent/).
+- [AI SRE Agent](/demos/agent-tracing/#ai-sre-agent): Incident response from alert to root cause, with the runbook fix proposed for on-call approval. [Playground](/playground/ai-sre-agent/).
+- [Kanaguri](/demos/agent-tracing/#kanaguri): Multi-agent video production with three human reviews and fact-id grounding. [Playground](/playground/kanaguri/).
+- [Vanguard](/demos/agent-tracing/#vanguard): Sales prep for AI pilot calls with rubric scoring; sends only when the AE asks. [Playground](/playground/vanguard/).
+- [Helix](/demos/agent-tracing/#helix): Clinical evidence briefs with verified citations and medical-reviewer sign-off. [Playground](/playground/helix/).
+- [SAGE](/demos/sage/): Forex strategy desk for a client where code decides and Claude explains with cited evidence. Paper trading only. [Playground](/playground/sage/).
+- [Proof of Investment](/demos/agent-tracing/#evals): Eval suites and before-and-after scores for every agent.
+
+## Side quests
 
 - [Training Platform](/demos/training-platform/): BANKING77 intent classification, calibrated human-review routing, reproducible training, recovery and evaluation evidence.
 - [Classifier evidence](/demos/training-platform/classifier-evidence.json): Measured encoder results, including test macro-F1, routing coverage, latency scope and environment. These are separate from the GPU LoRA experiment.
