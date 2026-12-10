@@ -28,21 +28,10 @@ AI platforms, LoRA fine-tuning, PyTorch, Ray, Databricks, Prompt engineering, Ag
 
 ## Side Quests
 
-- [Training Platform](/demos/training-platform/): A working 77-intent classifier: 90.86% test macro-F1, calibrated human-review routing and 11.71 ms CPU p95, built on reproducible Kaggle training, full-state recovery and Ray/PyTorch execution. Stack: Python, PyTorch, Ray, PEFT LoRA, Databricks.
 - [Legible](https://writelegible.com): A writing tracker for authors, designed as a calmer alternative to existing trackers. Stack: iOS, Swift, Full stack.
 - [Astra OS](https://astra-os.justjammin.workers.dev): A portable, spec-driven agent harness. Five gated phases take work from product intent to verified implementation, driving Pi or the coding CLI you already use. Stack: TypeScript, Pi SDK, LangGraph.js, Claude Code / Codex CLIs, Anthropic sandbox runtime, Zod.
-- [LENA](https://github.com/justjammin/lena): A model-agnostic agent harness that runs any model through one LangGraph state machine, with context engineering, multi-agent orchestration and RAG skillsets. Stack: Python, LangGraph, Claude / GPT / Gemini / Ollama, mem0 + Zep, PostgreSQL, OpenTelemetry.
-- [Argos](/#lab): LENA rebuilt as a TypeScript monorepo on the Flue agent-harness framework, with routing, guardrails and retrieval as independent packages. Stack: TypeScript, Flue, Valibot, Monorepo.
 - [xoxo-eval](https://xoxo.justjammin.workers.dev): A head-to-head workbench for coding agents. Two Claude Code or Codex candidates run isolated tasks, assertions check the result, and a blind judge compares them. Stack: TypeScript, Bun, Elysia, MCP, Claude Code + Codex headless.
-- [redMage](https://github.com/justjammin/redMage): A plugin that reveals requirements, shapes the plan and summons a coordinated party of agents to build and guard the change. Stack: Claude Code plugin, Codex plugin, Agent skills, Multi-agent party.
-- [GAVEL](https://github.com/justjammin/gavel): A loop-engineering framework that freezes contract-first RED proofs before an agent can grade its own work, and halts on spin or drift. Stack: TypeScript, Contract-first checks, Deterministic verification.
 - [promper](https://github.com/justjammin/promper): A prompt-engineering toolkit that routes rough intent to the specialist agent it belongs to before a run begins. Stack: TypeScript, Claude Code, Agent routing.
-- [invokerai](https://github.com/justjammin/invokerai): Routes a task to the right agent from 60+ curated agents with an offline ML classifier, served to 20+ editors over MCP. Stack: Python, Offline ML, MCP server.
-- [JungleJuice](https://github.com/justjammin/junglejuice): Five parallel OWASP agents browse bug bounty targets with Playwright, with Discord human gates before any payload runs or report is filed. Stack: Python, Anthropic SDK, FastAPI, Playwright, PostgreSQL, Discord gates.
-- [RAG against the machine](https://github.com/justjammin/RAG-against-the-machine): Agentic code Q&A: hybrid dense, BM25 and graph retrieval with cross-encoder reranking and HyDE, answered by Claude with citations. Stack: Python, Claude, MCP, ChromaDB / pgvector, BM25, Graphiti.
-- [Fellowship Chapel Greeter](/#lab): A first-visitor greeter that answers from a church's public pages with fused BM25, dense and HyDE retrieval and a reranker. Client scenario on synthetic questions. Stack: Python, LangGraph, FastAPI, Qdrant, Claude, Langfuse + LangSmith.
-- [LLM Output Arbitrator](/#lab): Checks competing model explanations against a safety vocabulary and recorded evidence, then picks the safest supported answer. Client scenario on synthetic data. Stack: Python, LangGraph, FastAPI, Pydantic.
-- [HotDrops](/#lab): A throwaway prototype that watches limited-drop listings and tells a shopper the moment a specific item is buyable at an acceptable price. Stack: TypeScript, Anthropic SDK, Playwright.
 
 ## For Agents
 

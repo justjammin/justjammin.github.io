@@ -17,8 +17,6 @@
 - [Vanguard: deal desk](/playground/vanguard/)
 - [Helix: evidence workbench](/playground/helix/)
 - [SAGE: strategy desk](/playground/sage/)
-- [Training Platform demo](/demos/training-platform/)
-- [Domain LoRA results](/demos/training-platform/#gpu)
 - [Build an agent MVP](/build-with-me/)
 
 ## For Agents
@@ -33,3 +31,4 @@
 - [Astra OS](https://astra-os.justjammin.workers.dev)
 - [xoxo-eval](https://xoxo.justjammin.workers.dev)
 - [Legible](https://writelegible.com)
+- [promper](https://github.com/justjammin/promper)

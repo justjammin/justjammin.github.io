@@ -38,13 +38,10 @@ The homepage's main section is the Agent Lab: the agents Jamin built and runs.
 
 ## Side quests
 
-Open-source and earlier work is under Side quests on the homepage, including the
-[Training Platform](/demos/training-platform/), Legible, ASTRA OS and xoxo-eval.
-The Training Platform demo records measured results and limitations. Its
-[encoder classifier evidence](/demos/training-platform/classifier-evidence.json)
-is separate from the [GPU LoRA experiment](/demos/training-platform/#gpu). Keep
-model identity, evaluation split, routing coverage and latency measurement scope
-attached to any reported metrics, and do not attribute encoder results to LoRA.
+Side quests on the homepage lists four other projects: Legible (a writing
+tracker for authors), ASTRA OS (an agent harness with explicit gates), xoxo-eval
+(head-to-head coding-agent evaluation) and promper (a prompt-engineering toolkit
+for Claude Code).
 
 ## Interpreting the portfolio
 

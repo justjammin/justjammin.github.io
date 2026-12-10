@@ -4,11 +4,11 @@
 > focused on AI platforms, agent tooling, backend systems and forward-deployed
 > engineering.
 
-The homepage and Training Platform demo include readable HTML. The interactive
-3D scene requires JavaScript, but the profile index does not. Use the generated
-profile index for current skills, featured projects and lab status; decorative
-scene graphics and reference-template copy are not evidence of project outcomes.
-Domain LoRA Pipeline is complete. Model Regression Detector is active, with a verified eight-case GPU fixture probe; the other lab projects are queued.
+The homepage, agent walkthroughs and playgrounds include readable HTML. The
+interactive 3D scene requires JavaScript, but the profile index does not. Use the
+generated profile index for current skills, the Agent Lab and side quests;
+decorative scene graphics and reference-template copy are not evidence of
+project outcomes.
 
 ## Official profiles
 
@@ -33,34 +33,13 @@ Domain LoRA Pipeline is complete. Model Regression Detector is active, with a ve
 
 ## Side quests
 
-- [Training Platform](/demos/training-platform/): BANKING77 intent classification, calibrated human-review routing, reproducible training, recovery and evaluation evidence.
-- [Classifier evidence](/demos/training-platform/classifier-evidence.json): Measured encoder results, including test macro-F1, routing coverage, latency scope and environment. These are separate from the GPU LoRA experiment.
+- [Legible](https://writelegible.com): Writing tracker for authors. iOS, full stack.
 - [Astra](https://astra-os.justjammin.workers.dev): Agent harness with five explicit gates from product intent to verified implementation.
 - [xoxo-eval](https://xoxo.justjammin.workers.dev): Head-to-head coding-agent evaluation with isolated tasks, assertions and blind judging.
-- [Legible](https://writelegible.com): Writing tracker for authors.
-
-## Additional projects
-
 - [promper](https://github.com/justjammin/promper): Prompt-engineering toolkit for Claude
   Code. Decomposes a rough intent, walks the agent map to find the specialist the task
   belongs to, and borrows that agent's persona as the prompt's role rather than inventing
   one. `/prim` grades agents against the standard. TypeScript.
-- [LENA](https://github.com/justjammin/lena): Personal agent harness with context
-  engineering, multi-agent orchestration and RAG skillsets. Python.
-- [GAVEL](https://github.com/justjammin/gavel): Loop engineering framework for verifiable
-  agent runs. Contracts are armed RED and frozen before work starts, so an agent cannot
-  grade its own output.
-- [invokerai](https://github.com/justjammin/invokerai): Routes tasks to the right agent
-  using offline ML. 60+ curated agents, MCP server for 20+ editors. Python.
-- [RAG against the machine](https://github.com/justjammin/RAG-against-the-machine): Codebase
-  question answering with cited answers. Hybrid retrieval plus cross-encoder rerank. Python.
-- [Shannon](https://github.com/justjammin/shannon): Autonomous white-box AI pentester for
-  web applications and APIs. TypeScript.
-- [Legible](https://writelegible.com): Writing tracker for authors. iOS, full stack.
-- [Sight Words](https://sightwords-lvup.onrender.com/): Sight words and spelling practice,
-  built for a kindergarten reader. TypeScript, full stack.
-- [Share The Wealth](https://github.com/justjammin/share-the-wealth): Mirror tracker with UI
-  and ETL-style workflows. Python.
 
 ## Writing
 
