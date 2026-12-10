@@ -1024,7 +1024,7 @@ function makeCRT(g, w, h, d, style, ctex, i) {
 
 /* ================= CRT portfolio: seven sites / demos drawn on canvases ================= */
 const PORTFOLIO = [
-  { title: "RCM Denial Agent", kind: "Healthcare RCM · RAG · Human gate", desc: "Works a denied-claims queue. Rules close the denials with one right answer; for the rest it retrieves payer policy, drafts an appeal, and a code validator enforces citations and the $50 write-off limit before a biller approves. — A recorded run. Open the Agent Lab card to watch it.", draw(g, w, h, t) {
+  { title: "RCM Denial Agent", kind: "Healthcare RCM · RAG · Human gate", desc: "Works a denied-claims queue. Rules close the denials with one right answer; for the rest it retrieves payer policy, drafts an appeal, and a code validator enforces citations and the $50 write-off limit before a biller approves. — Open the Agent Lab card to see it run.", draw(g, w, h, t) {
     g.fillStyle = '#070707'; g.fillRect(0, 0, w, h);
     g.fillStyle = '#e6e6e6'; g.font = '700 14px "Geist"'; g.textBaseline = 'top'; g.textAlign = 'left'; g.fillText('halide', 24, 18); g.font = '600 11px "Geist"'; g.fillStyle = '#9a9a9a'; ['Schedule', 'Speakers', 'Tickets', 'Venue'].forEach((s, i) => g.fillText(s, 300 + i * 74, 20)); g.fillStyle = '#004dff'; g.fillRect(24, 40, w - 48, 1);
     g.fillStyle = '#e6e6e6'; g.font = '700 74px "Geist"'; g.fillText('LAUNCH', 22, 62); g.fillText("'26", 22, 134); g.fillStyle = '#004dff'; g.font = '600 13px "Geist Mono"'; g.fillText('SEP 24 — SAN FRANCISCO', 24, 220);
@@ -1034,7 +1034,7 @@ const PORTFOLIO = [
     g.restore();
     const cx = 420 + Math.sin(t * 0.7) * 120, cy = 150 + Math.cos(t * 0.9) * 40; g.fillStyle = '#fff'; g.beginPath(); g.moveTo(cx, cy); g.lineTo(cx + 12, cy + 10); g.lineTo(cx + 5, cy + 11); g.lineTo(cx + 2, cy + 18); g.closePath(); g.fill();
   } },
-  { title: "AI SRE Agent", kind: "Incident response · RAG · Human gate", desc: "Takes an alert to a root cause: reads metrics, logs and recent deploys, retrieves the matching runbook and postmortem, and proposes the runbook fix for on-call to approve. It refuses the pool bump behind a past outage. — A recorded run. Open the Agent Lab card to watch it.", draw(g, w, h, t) {
+  { title: "AI SRE Agent", kind: "Incident response · RAG · Human gate", desc: "Takes an alert to a root cause: reads metrics, logs and recent deploys, retrieves the matching runbook and postmortem, and proposes the runbook fix for on-call to approve. It refuses the pool bump behind a past outage. — Open the Agent Lab card to see it run.", draw(g, w, h, t) {
     const gr = g.createLinearGradient(0, 0, w, h); gr.addColorStop(0, '#f6f0e8'); gr.addColorStop(1, '#e2d8cc'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
     g.strokeStyle = 'rgba(255,255,255,0.5)'; g.lineWidth = 18; for (let x = -200; x < w + 200; x += 70) { g.beginPath(); g.moveTo(x, h); g.lineTo(x + 240, 0); g.stroke(); }
     g.fillStyle = '#141414'; g.font = '600 12px "Geist"'; g.textBaseline = 'top'; g.textAlign = 'left'; g.fillText('lumenary', 24, 18); g.fillStyle = '#777'; ['Product', 'Story', 'Order'].forEach((s, i) => g.fillText(s, 450 + i * 58, 18));
@@ -1044,7 +1044,7 @@ const PORTFOLIO = [
     g.fillStyle = '#141414'; g.beginPath(); g.roundRect(350, 270, 130, 36, 18); g.fill(); g.fillStyle = '#fff'; g.font = '600 12px "Geist"'; g.fillText('Reserve — $299', 366, 281);
     const sx = ((t * 0.12) % 1.5 - 0.25) * w; const sg = g.createLinearGradient(sx - 120, 0, sx + 120, 0); sg.addColorStop(0, 'rgba(255,255,255,0)'); sg.addColorStop(0.5, 'rgba(255,255,255,0.45)'); sg.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = sg; g.fillRect(0, 0, w, h);
   } },
-  { title: "Kanaguri", kind: "Multi-agent · Subagents · Review gates", desc: "A producer agent hands a video brief to planner, researcher, scriptwriter and editor subagents. A human reviews the plan, the research and the final script, and every fact in the script carries an approved fact id. — A recorded run. Open the Agent Lab card to watch it.", draw(g, w, h, t) {
+  { title: "Kanaguri", kind: "Multi-agent · Subagents · Review gates", desc: "A producer agent hands a video brief to planner, researcher, scriptwriter and editor subagents. A human reviews the plan, the research and the final script, and every fact in the script carries an approved fact id. — Open the Agent Lab card to see it run.", draw(g, w, h, t) {
     const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#6fa8e6'); gr.addColorStop(0.6, '#a9cdf2'); gr.addColorStop(1, '#dbe9f7'); g.fillStyle = gr; g.fillRect(0, 0, w, h);
     const cloud = (x, y, r) => { for (let k = 0; k < 5; k++) { const rg = g.createRadialGradient(x + k * r * 0.5, y + (k % 2) * r * 0.2, 0, x + k * r * 0.5, y, r); rg.addColorStop(0, 'rgba(255,255,255,1)'); rg.addColorStop(0.5, 'rgba(255,255,255,0.9)'); rg.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = rg; g.fillRect(x - r, y - r, r * 4, r * 2); } };
     cloud(60 + Math.sin(t * 0.2) * 30, 140, 60); cloud(330 + Math.cos(t * 0.15) * 40, 90, 50); cloud(480 + Math.sin(t * 0.25) * 25, 330, 70);
@@ -1052,7 +1052,7 @@ const PORTFOLIO = [
     g.font = '600 12px "Geist"'; g.fillStyle = '#1a2b4a'; g.fillText('SS26 LOOKBOOK — SCROLL TO EXPLORE', 44, 262);
     for (let i = 0; i < 5; i++) { const x = 40 + i * 116 - ((t * 30) % 116); g.fillStyle = ['#3f6ae3', '#1a2b4a', '#4cc9f2', '#8ab4d8', '#f0f0f0'][i]; g.fillRect(x, 300, 100, 140); g.fillStyle = 'rgba(0,0,0,0.35)'; g.fillRect(x, 410, 100, 30); g.fillStyle = '#fff'; g.font = '600 10px "Geist Mono"'; g.fillText('LOOK 0' + (i + 1), x + 8, 420); }
   } },
-  { title: "Vanguard", kind: "Sales enablement · RAG · LLM judge", desc: "Preps an account executive for an AI pilot call: retrieves the account's notes and a comparable case study, scores the use case on a rubric, and drafts a pilot outline that only goes out when the AE asks and approves. — A recorded run. Open the Agent Lab card to watch it.", draw(g, w, h, t) {
+  { title: "Vanguard", kind: "Sales enablement · RAG · LLM judge", desc: "Preps an account executive for an AI pilot call: retrieves the account's notes and a comparable case study, scores the use case on a rubric, and drafts a pilot outline that only goes out when the AE asks and approves. — Open the Agent Lab card to see it run.", draw(g, w, h, t) {
     g.fillStyle = '#ff8fc4'; g.fillRect(0, 0, w, h);
     g.save(); g.translate(w / 2, h / 2); g.rotate(t * 0.15); for (let i = 0; i < 24; i++) { g.fillStyle = i % 2 ? '#ff5fae' : '#ffb1d6'; g.beginPath(); g.moveTo(0, 0); g.arc(0, 0, 700, i * Math.PI / 12, (i + 1) * Math.PI / 12); g.closePath(); g.fill(); } g.restore();
     g.font = '700 82px "Geist"'; g.textBaseline = 'top'; g.textAlign = 'center'; g.lineJoin = 'round'; g.strokeStyle = '#1a1a1a'; g.lineWidth = 8; g.strokeText('Moonrake', w / 2, 60); g.fillStyle = '#5ce4ff'; g.fillText('Moonrake', w / 2, 60);
@@ -1060,7 +1060,7 @@ const PORTFOLIO = [
     for (let i = 0; i < 4; i++) { const x = 60 + i * 135, y = 200 + Math.sin(t * 2 + i) * 6; g.fillStyle = '#fff'; g.beginPath(); g.roundRect(x, y, 115, 150, 12); g.fill(); g.fillStyle = ['#5ce4ff', '#1a1a1a', '#7a4bff', '#ff5fae'][i]; g.beginPath(); g.roundRect(x + 14, y + 14, 87, 80, 8); g.fill(); g.fillStyle = '#1a1a1a'; g.font = '700 12px "Geist"'; g.textAlign = 'left'; g.fillText(['HOODIE', 'TEE', 'CAP', 'DROP 04'][i], x + 14, y + 106); g.font = '600 11px "Geist"'; g.fillText('$' + [64, 32, 28, 89][i], x + 14, y + 124); g.textAlign = 'center'; }
     g.fillStyle = '#1a1a1a'; g.font = '700 13px "Geist Mono"'; g.fillText('NEW DROP IN ' + String(59 - Math.floor(t) % 60).padStart(2, '0') + ':' + String(59 - Math.floor(t * 7) % 60).padStart(2, '0'), w / 2, 400);
   } },
-  { title: "Helix", kind: "Life sciences · RAG · Citation check", desc: "Writes evidence briefs from a synthetic trial corpus. A citation checker blocks any finding without a source, null results and harms are reported, and a medical reviewer signs off before anything publishes. — A recorded run. Open the Agent Lab card to watch it.", draw(g, w, h, t) {
+  { title: "Helix", kind: "Life sciences · RAG · Citation check", desc: "Writes evidence briefs from a synthetic trial corpus. A citation checker blocks any finding without a source, null results and harms are reported, and a medical reviewer signs off before anything publishes. — Open the Agent Lab card to see it run.", draw(g, w, h, t) {
     g.fillStyle = '#0b0d12'; g.fillRect(0, 0, w, h); g.fillStyle = '#10131a'; g.fillRect(0, 0, 150, h);
     g.textBaseline = 'top'; g.textAlign = 'left'; g.fillStyle = '#e6e6e6'; g.font = '700 13px "Geist"'; g.fillText('northwind', 18, 18);
     ['Overview', 'Fleet', 'Routes', 'Alerts', 'Billing'].forEach((m, i) => { g.fillStyle = i === 1 ? '#1d2230' : 'transparent'; g.fillRect(10, 56 + i * 30, 130, 26); g.fillStyle = i === 1 ? '#fff' : '#8a8f9c'; g.font = '500 12px "Geist"'; g.fillText(m, 20, 62 + i * 30); });
@@ -1073,14 +1073,14 @@ const PORTFOLIO = [
     for (let i = 0; i < 12; i++) { const bh = 30 + (Math.sin(i * 1.7 + t * 0.8) * 0.5 + 0.5) * 90; g.fillStyle = i === 7 ? '#004dff' : '#2f6df6'; g.fillRect(184 + i * 36, 440 - bh, 24, bh); }
     g.fillStyle = '#8a8f9c'; g.font = '500 11px "Geist"'; g.fillText('Load by hub', 184, 318);
   } },
-  { title: "SAGE", kind: "Client build · Code decides · Claude explains", desc: "A paper-trading desk for a client's written forex strategy. Code checks six gates on every hourly candle and keeps the ledger; Claude Haiku, Sonnet and Opus explain setups in Slack with cited evidence, behind an advice check and a daily spend cap. Claude can never place a trade. — A recorded run. Open the Agent Lab card to watch it.", draw(g, w, h, t) {
+  { title: "SAGE", kind: "Client build · Code decides · Claude explains", desc: "A paper-trading desk for a client's written forex strategy. Code checks six gates on every hourly candle and keeps the ledger; Claude Haiku, Sonnet and Opus explain setups in Slack with cited evidence, behind an advice check and a daily spend cap. Claude can never place a trade. — Open the Agent Lab card to see it run.", draw(g, w, h, t) {
     g.fillStyle = '#12050a'; g.fillRect(0, 0, w, h); const cx = 320, cy = 200;
     g.strokeStyle = '#104aff'; g.lineWidth = 3; for (let i = 0; i < 8; i++) { const k = ((t * 0.5 + i / 8) % 1); const s = Math.pow(k, 2.2); g.globalAlpha = 0.2 + s * 0.8; g.strokeRect(cx - (20 + s * 700) / 2, cy - (14 + s * 520) / 2, 20 + s * 700, 14 + s * 520); } g.globalAlpha = 1;
     g.textAlign = 'center'; g.textBaseline = 'top'; g.fillStyle = '#004dff'; g.font = '700 54px "Geist"'; g.fillText('ORBTL', cx, 110); g.fillText('DEFENDER', cx, 166);
     g.fillStyle = '#90b0ff'; g.font = '700 16px "Geist Mono"'; if (Math.floor(t * 2) % 2 === 0) g.fillText('PLAYABLE ON THE CABINET', cx, 300);
     for (let i = 0; i < 6; i++) { const ex = 80 + i * 96 + Math.sin(t * 2 + i) * 20, ey = 380 + Math.cos(t * 1.5 + i) * 10; g.fillStyle = '#004dff'; g.fillRect(ex, ey, 26, 26); g.fillStyle = '#12050a'; g.fillRect(ex + 6, ey + 8, 4, 6); g.fillRect(ex + 16, ey + 8, 4, 6); }
   } },
-  { title: "Finbot", kind: "Prototype · Evidence UI · Synthetic data", desc: "The October prototype SAGE grew from: an owner-gated evidence workspace with an evaluation cutoff, a candle inspector, TradingView widgets, structured Claude explanations with citation checks, and seven Slack sender bots labelled demo only. — A recorded run. Open the Agent Lab card to watch it.", draw(g, w, h, t) {
+  { title: "Proof of Investment", kind: "Evals · LangSmith · Before / after", desc: "Every agent above has an eval suite for the things it must get right, run as LangSmith experiments. The evals found a blind pool bump, a $1,200 unapproved write-off and skipped reviews; each fix was measured before it shipped. — Open the Agent Lab card to see it run.", draw(g, w, h, t) {
     g.fillStyle = '#1230d0'; g.fillRect(0, 0, w, h);
     g.strokeStyle = 'rgba(255,255,255,0.18)'; g.lineWidth = 1; for (let x = 0; x < w; x += 40) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.stroke(); } for (let y = 0; y < h; y += 40) { g.beginPath(); g.moveTo(0, y); g.lineTo(w, y); g.stroke(); }
     g.save(); g.translate(200, 230); g.rotate(t * 0.3); g.fillStyle = '#fff'; g.beginPath(); g.moveTo(0, -120); g.lineTo(104, 60); g.lineTo(-104, 60); g.closePath(); g.fill(); g.fillStyle = '#1230d0'; g.beginPath(); g.arc(0, 0, 40, 0, Math.PI * 2); g.fill(); g.restore();
@@ -1091,7 +1091,7 @@ const PORTFOLIO = [
 
 /* ---------- neon sign, TVs, scribble ---------- */
 
-["/demos/agent-tracing/agent-rcm-denial-agent.jpg","/demos/agent-tracing/agent-ai-sre-agent.jpg","/demos/agent-tracing/agent-kanaguri.jpg","/demos/agent-tracing/agent-vanguard.jpg","/demos/agent-tracing/agent-helix.jpg","/demos/sage/sage.jpg","/demos/sage/finbot.jpg"].forEach((path, index) => {
+["/agent-lab/rcm-denial-agent.jpg","/agent-lab/ai-sre-agent.jpg","/agent-lab/kanaguri.jpg","/agent-lab/vanguard.jpg","/agent-lab/helix.jpg","/agent-lab/sage.jpg","/agent-lab/agent-evals.jpg"].forEach((path, index) => {
   if (!PORTFOLIO[index]) return;
   const image = new Image();
   image.src = path;
