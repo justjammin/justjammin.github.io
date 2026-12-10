@@ -25,21 +25,25 @@ AI platforms, LoRA fine-tuning, PyTorch, Ray, Databricks, Prompt engineering, Ag
 
 ## Lab
 
-- Model Regression Detector — active. Recorded Qwen evaluation on a Kaggle T4: a prompt change drops fixture accuracy from 87.5% to 25%, with immutable evidence and a failing regression gate.
-- LLM Cost Autopilot — queued. Queue-driven budget controller that measures LLM spend and applies safe routing and batch policies automatically.
-- AI Failure Forensics — queued. Trace-first incident workbench for reconstructing why an AI feature failed across requests, tools, and model calls.
-- Self-Healing Docs — queued. GitHub automation that detects stale code examples and opens focused documentation repairs with evidence.
-- LLM Output Arbitrator — queued. Graph-based arbitration service that compares candidate model outputs and selects the safest useful response.
-- Hybrid RAG Pipeline — queued. Production retrieval pipeline combining vector search, BM25, transformer embeddings, and cross-encoder reranking.
-- Semantic LLM Cache — queued. Fast request cache that reuses semantically equivalent LLM work while preserving freshness and safety boundaries.
-- Guarded Text-to-SQL — queued. Text-to-SQL gateway that validates generated queries against schema, policy, and resource guards before execution.
-- Prompt Experiment Platform — queued. Experiment workspace for versioning prompts, replaying datasets, and comparing model outcomes with reproducible evidence.
-- Domain LoRA Pipeline — complete. Working BANKING77 classifier with 90.86% test macro-F1, calibrated routing and a local prediction app. Compare TF-IDF with a Kaggle-trained encoder, recover training state, and carry versioned evaluation artifacts into Databricks.
-- Observable LLM Gateway — queued. Provider-neutral LLM gateway with request tracing, Redis-backed controls, and operationally useful telemetry.
-- AI Feature Flags — queued. Typed feature-control plane for safely rolling out AI behavior by cohort, model, risk, and measured outcome.
-- Eval Dataset Generator — queued. Durable workflow that turns source material into reviewed evaluation datasets with traceable provenance.
-- Multimodal Doc Processor — queued. Asynchronous document pipeline that extracts text, tables, and images for human-reviewed multimodal knowledge work.
-- Agent Orchestration Lab — queued. Inspectable multi-agent runtime for composing workflows, persisting state, and evaluating orchestration decisions.
+- RCM Denial Agent. Works denied claims from an event bus. Rules close the denials with one right answer; the agent reads the rest from an evidence packet with read-only tools, and a validator checks every proposed appeal or corrected claim before it leaves. Stack: Python, Amazon Bedrock, EventBridge + SQS, Step Functions, Lambda + Powertools, CloudWatch + X-Ray.
+- AI SRE Agent. Investigates an alert across logs, metrics and recent deploys, then proposes a root cause and a remediation for an on-call engineer to approve. Stack: TypeScript, Pi harness, Amazon Bedrock, Langfuse, Datadog.
+- Kanaguri Multi-Agent System. A content-production system where planner, researcher, scriptwriter and editor agents hand work through human review gates to a finished video. Stack: Claude Code plugin, Subagents + skills, Factory DAG runtime, Remotion, Playwright, Higgsfield.
+- Vanguard. A sales-enablement agent that researches an account, preps the call, qualifies the AI use case and drafts a pilot outline. Stack: Claude Managed Agents, Claude Code subagent, Skill, Local MCP server.
+- Helix. A health and life sciences agent that produces cited evidence briefs from public literature, with no patient data and human sign-off. Stack: Claude Managed Agents, Orchestrator-workers, Skill, Local MCP server.
+- SAGE. Evaluates currency-pair strategies and records simulated trades for human review. Signal-judge, evidence-advisor and review-analyst agents score setups against a rubric and never issue trade instructions. Stack: Claude Managed Agents, Claude Agent SDK, LangChain, Vercel Functions.
+- Astra OS. A portable, spec-driven agent harness. Five gated phases take work from product intent to verified implementation, driving Pi or the coding CLI you already use. Stack: TypeScript, Pi SDK, LangGraph.js, Claude Code / Codex CLIs, Anthropic sandbox runtime, Zod.
+- LENA. A model-agnostic agent harness that runs any model through one LangGraph state machine, with context engineering, multi-agent orchestration and RAG skillsets. Stack: Python, LangGraph, Claude / GPT / Gemini / Ollama, mem0 + Zep, PostgreSQL, OpenTelemetry.
+- Argos. LENA rebuilt as a TypeScript monorepo on the Flue agent-harness framework, with routing, guardrails and retrieval as independent packages. Stack: TypeScript, Flue, Valibot, Monorepo.
+- xoxo-eval. A head-to-head workbench for coding agents. Two Claude Code or Codex candidates run isolated tasks, assertions check the result, and a blind judge compares them. Stack: TypeScript, Bun, Elysia, MCP, Claude Code + Codex headless.
+- redMage. A plugin that reveals requirements, shapes the plan and summons a coordinated party of agents to build and guard the change. Stack: Claude Code plugin, Codex plugin, Agent skills, Multi-agent party.
+- GAVEL. A loop-engineering framework that freezes contract-first RED proofs before an agent can grade its own work, and halts on spin or drift. Stack: TypeScript, Contract-first checks, Deterministic verification.
+- promper. A prompt-engineering toolkit that routes rough intent to the specialist agent it belongs to before a run begins. Stack: TypeScript, Claude Code, Agent routing.
+- invokerai. Routes a task to the right agent from 60+ curated agents with an offline ML classifier, served to 20+ editors over MCP. Stack: Python, Offline ML, MCP server.
+- JungleJuice. Five parallel OWASP agents browse bug bounty targets with Playwright, with Discord human gates before any payload runs or report is filed. Stack: Python, Anthropic SDK, FastAPI, Playwright, PostgreSQL, Discord gates.
+- RAG against the machine. Agentic code Q&A: hybrid dense, BM25 and graph retrieval with cross-encoder reranking and HyDE, answered by Claude with citations. Stack: Python, Claude, MCP, ChromaDB / pgvector, BM25, Graphiti.
+- Fellowship Chapel Greeter. A first-visitor greeter that answers from a church's public pages with fused BM25, dense and HyDE retrieval and a reranker. Client scenario on synthetic questions. Stack: Python, LangGraph, FastAPI, Qdrant, Claude, Langfuse + LangSmith.
+- LLM Output Arbitrator. Checks competing model explanations against a safety vocabulary and recorded evidence, then picks the safest supported answer. Client scenario on synthetic data. Stack: Python, LangGraph, FastAPI, Pydantic.
+- HotDrops. A throwaway prototype that watches limited-drop listings and tells a shopper the moment a specific item is buyable at an acceptable price. Stack: TypeScript, Anthropic SDK, Playwright.
 
 ## For Agents
 

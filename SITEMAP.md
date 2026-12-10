@@ -10,8 +10,9 @@
 - [About](/#blog)
 - [Training Platform demo](/demos/training-platform/)
 - [Domain LoRA results](/demos/training-platform/#gpu)
-
-- [Model Regression Detector results](/demos/model-regression-detector/)
+- [RCM Denial Agent build walkthrough](/demos/rcm-denial-agent/)
+- [Agent tracing and RAG: three days, five agents](/demos/agent-tracing/)
+- [Build an agent MVP](/build-with-me/)
 
 ## For Agents
 
