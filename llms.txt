@@ -23,11 +23,11 @@ project outcomes.
 
 ## Agent Lab
 
-- [RCM Denial Agent](/demos/rcm-denial-agent/): Healthcare revenue cycle. Works denied claims with payer-policy retrieval and a validator; a biller approves every submission. [Playground](/playground/rcm-denial-agent/).
-- [AI SRE Agent](/demos/agent-tracing/#ai-sre-agent): Incident response from alert to root cause, with the runbook fix proposed for on-call approval. [Playground](/playground/ai-sre-agent/).
-- [Kanaguri](/demos/agent-tracing/#kanaguri): Multi-agent video production with three human reviews and fact-id grounding. [Playground](/playground/kanaguri/).
-- [Vanguard](/demos/agent-tracing/#vanguard): Sales prep for AI pilot calls with rubric scoring; sends only when the AE asks. [Playground](/playground/vanguard/).
-- [Helix](/demos/agent-tracing/#helix): Clinical evidence briefs with verified citations and medical-reviewer sign-off. [Playground](/playground/helix/).
+- [RCM Denial Agent](/agents/rcm-denial-agent/): Healthcare revenue cycle. Works denied claims with payer-policy retrieval and a validator; a biller approves every submission. [Playground](/playground/rcm-denial-agent/).
+- [AI SRE Agent](/agents/ai-sre-agent/): Incident response from alert to root cause, with the runbook fix proposed for on-call approval. [Playground](/playground/ai-sre-agent/).
+- [Kanaguri](/agents/kanaguri/): Multi-agent video production with three human reviews and fact-id grounding. [Playground](/playground/kanaguri/).
+- [Vanguard](/agents/vanguard/): Sales prep for AI pilot calls with rubric scoring; sends only when the AE asks. [Playground](/playground/vanguard/).
+- [Helix](/agents/helix/): Clinical evidence briefs with verified citations and medical-reviewer sign-off. [Playground](/playground/helix/).
 - [SAGE](/demos/sage/): Forex strategy desk for a client where code decides and Claude explains with cited evidence. Paper trading only. [Playground](/playground/sage/).
 - [Proof of Investment](/demos/agent-tracing/#evals): Eval suites and before-and-after scores for every agent.
 

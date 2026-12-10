@@ -1080,7 +1080,7 @@ const PORTFOLIO = [
     g.fillStyle = '#90b0ff'; g.font = '700 16px "Geist Mono"'; if (Math.floor(t * 2) % 2 === 0) g.fillText('PLAYABLE ON THE CABINET', cx, 300);
     for (let i = 0; i < 6; i++) { const ex = 80 + i * 96 + Math.sin(t * 2 + i) * 20, ey = 380 + Math.cos(t * 1.5 + i) * 10; g.fillStyle = '#004dff'; g.fillRect(ex, ey, 26, 26); g.fillStyle = '#12050a'; g.fillRect(ex + 6, ey + 8, 4, 6); g.fillRect(ex + 16, ey + 8, 4, 6); }
   } },
-  { title: "Proof of Investment", kind: "Evals · LangSmith · Before / after", desc: "Every agent above has an eval suite for the things it must get right, run as LangSmith experiments. The evals found a blind pool bump, a $1,200 unapproved write-off and skipped reviews; each fix was measured before it shipped. — Open the Agent Lab card to see it run.", draw(g, w, h, t) {
+  { title: "Gym Rush", kind: "Browser game · Canvas · Web Audio", desc: "A side quest. Chase a raccoon that stole the town's protein and strike the pose cut into each wall to burst through it. One HTML file, no dependencies. Play it at justjammin.github.io/gym-rush.", draw(g, w, h, t) {
     g.fillStyle = '#1230d0'; g.fillRect(0, 0, w, h);
     g.strokeStyle = 'rgba(255,255,255,0.18)'; g.lineWidth = 1; for (let x = 0; x < w; x += 40) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.stroke(); } for (let y = 0; y < h; y += 40) { g.beginPath(); g.moveTo(0, y); g.lineTo(w, y); g.stroke(); }
     g.save(); g.translate(200, 230); g.rotate(t * 0.3); g.fillStyle = '#fff'; g.beginPath(); g.moveTo(0, -120); g.lineTo(104, 60); g.lineTo(-104, 60); g.closePath(); g.fill(); g.fillStyle = '#1230d0'; g.beginPath(); g.arc(0, 0, 40, 0, Math.PI * 2); g.fill(); g.restore();
@@ -1091,7 +1091,7 @@ const PORTFOLIO = [
 
 /* ---------- neon sign, TVs, scribble ---------- */
 
-["/agent-lab/rcm-denial-agent.jpg","/agent-lab/ai-sre-agent.jpg","/agent-lab/kanaguri.jpg","/agent-lab/vanguard.jpg","/agent-lab/helix.jpg","/agent-lab/sage.jpg","/agent-lab/agent-evals.jpg"].forEach((path, index) => {
+["/agent-lab/rcm-denial-agent.jpg","/agent-lab/ai-sre-agent.jpg","/agent-lab/kanaguri.jpg","/agent-lab/vanguard.jpg","/agent-lab/helix.jpg","/agent-lab/sage.jpg"].forEach((path, index) => {
   if (!PORTFOLIO[index]) return;
   const image = new Image();
   image.src = path;
@@ -1104,6 +1104,19 @@ const PORTFOLIO = [
     g.drawImage(image, (w - width) / 2, (h - height) / 2, width, height);
   };
 });
+// The CRT after the agents plays the Gym Rush trailer.
+if (PORTFOLIO[["/agent-lab/rcm-denial-agent.jpg","/agent-lab/ai-sre-agent.jpg","/agent-lab/kanaguri.jpg","/agent-lab/vanguard.jpg","/agent-lab/helix.jpg","/agent-lab/sage.jpg"].length]) {
+  const video = Object.assign(document.createElement('video'), { src: '/agent-lab/gym-rush.mp4', muted: true, loop: true, playsInline: true, autoplay: true, preload: 'auto' });
+  video.play().catch(() => {});
+  PORTFOLIO[["/agent-lab/rcm-denial-agent.jpg","/agent-lab/ai-sre-agent.jpg","/agent-lab/kanaguri.jpg","/agent-lab/vanguard.jpg","/agent-lab/helix.jpg","/agent-lab/sage.jpg"].length].draw = (g, w, h) => {
+    g.fillStyle = '#07101d';
+    g.fillRect(0, 0, w, h);
+    if (video.readyState < 2) return;
+    const scale = Math.min(w / video.videoWidth, h / video.videoHeight);
+    const width = video.videoWidth * scale, height = video.videoHeight * scale;
+    g.drawImage(video, (w - width) / 2, (h - height) / 2, width, height);
+  };
+}
 const tvTextures = [];
 const TV = [];
 const tvHit = [];

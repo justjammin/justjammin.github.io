@@ -19,11 +19,11 @@ The homepage's main section is the Agent Lab: the agents Jamin built and runs.
 
 | Agent | Industry | What it does | Walkthrough | Playground |
 |---|---|---|---|---|
-| RCM Denial Agent | Healthcare revenue cycle | Works denied insurance claims; a biller approves every submission | [Walkthrough](/demos/rcm-denial-agent/) | [Denials workbench](/playground/rcm-denial-agent/) |
-| AI SRE Agent | Infrastructure | Takes an alert to a root cause and proposes the runbook fix for on-call to approve | [Traced run](/demos/agent-tracing/#ai-sre-agent) | [Incident console](/playground/ai-sre-agent/) |
-| Kanaguri | Media | A producer agent runs planner, researcher, scriptwriter and editor subagents with three human reviews | [Traced run](/demos/agent-tracing/#kanaguri) | [Production studio](/playground/kanaguri/) |
-| Vanguard | Sales | Preps an account executive for an AI pilot call and sends only when asked | [Traced run](/demos/agent-tracing/#vanguard) | [Deal desk](/playground/vanguard/) |
-| Helix | Life sciences | Writes evidence briefs with verified citations; a medical reviewer signs off | [Traced run](/demos/agent-tracing/#helix) | [Evidence workbench](/playground/helix/) |
+| RCM Denial Agent | Healthcare revenue cycle | Works denied insurance claims; a biller approves every submission | [Agent page](/agents/rcm-denial-agent/) · [Build walkthrough](/demos/rcm-denial-agent/) | [Denials workbench](/playground/rcm-denial-agent/) |
+| AI SRE Agent | Infrastructure | Takes an alert to a root cause and proposes the runbook fix for on-call to approve | [Agent page](/agents/ai-sre-agent/) | [Incident console](/playground/ai-sre-agent/) |
+| Kanaguri | Media | A producer agent runs planner, researcher, scriptwriter and editor subagents with three human reviews | [Agent page](/agents/kanaguri/) | [Production studio](/playground/kanaguri/) |
+| Vanguard | Sales | Preps an account executive for an AI pilot call and sends only when asked | [Agent page](/agents/vanguard/) | [Deal desk](/playground/vanguard/) |
+| Helix | Life sciences | Writes evidence briefs with verified citations; a medical reviewer signs off | [Agent page](/agents/helix/) | [Evidence workbench](/playground/helix/) |
 | SAGE | Finance | A paper-trading desk where code checks a client’s strategy and Claude explains with cited evidence | [Stack run-through](/demos/sage/) | [Strategy desk](/playground/sage/) |
 
 - The five LangSmith-traced agents run on Managed Deep Agents with Claude, BM25
