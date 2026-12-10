@@ -1073,7 +1073,7 @@ const PORTFOLIO = [
     for (let i = 0; i < 12; i++) { const bh = 30 + (Math.sin(i * 1.7 + t * 0.8) * 0.5 + 0.5) * 90; g.fillStyle = i === 7 ? '#004dff' : '#2f6df6'; g.fillRect(184 + i * 36, 440 - bh, 24, bh); }
     g.fillStyle = '#8a8f9c'; g.font = '500 11px "Geist"'; g.fillText('Load by hub', 184, 318);
   } },
-  { title: "SAGE", kind: "Client build · Code decides · Claude explains", desc: "A paper-trading desk for a client's written forex strategy. Code checks six gates on every hourly candle and keeps the ledger; Claude Haiku, Sonnet and Opus explain setups in Slack with cited evidence, behind an advice check and a daily spend cap. Claude can never place a trade. — Open the Agent Lab card to see it run.", draw(g, w, h, t) {
+  { title: "SAGE", kind: "Client build · Code decides · Claude explains", desc: "A paper-trading desk for a client's written forex strategy. Code checks six gates on every hourly candle and keeps the ledger; Claude explains setups in Slack with cited evidence, behind an advice check and a daily spend cap. Claude can never place a trade. — Open the Agent Lab card to see it run.", draw(g, w, h, t) {
     g.fillStyle = '#12050a'; g.fillRect(0, 0, w, h); const cx = 320, cy = 200;
     g.strokeStyle = '#104aff'; g.lineWidth = 3; for (let i = 0; i < 8; i++) { const k = ((t * 0.5 + i / 8) % 1); const s = Math.pow(k, 2.2); g.globalAlpha = 0.2 + s * 0.8; g.strokeRect(cx - (20 + s * 700) / 2, cy - (14 + s * 520) / 2, 20 + s * 700, 14 + s * 520); } g.globalAlpha = 1;
     g.textAlign = 'center'; g.textBaseline = 'top'; g.fillStyle = '#004dff'; g.font = '700 54px "Geist"'; g.fillText('ORBTL', cx, 110); g.fillText('DEFENDER', cx, 166);
